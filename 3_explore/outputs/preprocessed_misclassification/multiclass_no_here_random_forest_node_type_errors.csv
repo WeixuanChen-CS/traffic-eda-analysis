@@ -1,0 +1,12 @@
+type,total_nodes,misclassified_nodes,error_rate
+highway_interchange,13,6,0.4615
+avenue_intersection,11,5,0.4545
+transit,5,2,0.4
+hospital,6,2,0.3333
+high_school,3,1,0.3333
+park,4,1,0.25
+airport,1,0,0.0
+college,1,0,0.0
+stadium,1,0,0.0
+university,3,0,0.0
+venue,2,0,0.0

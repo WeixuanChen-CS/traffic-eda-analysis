@@ -1,0 +1,30 @@
+id,name,type,lat,lon,true_label,predicted_label,true_label_name,predicted_label_name,is_misclassified,description,node_index,here_avg_jam_factor_raw
+LOC_152,Strake Jesuit,high_school,29.72,-95.52,0,1,free_flow,congested,True,Intersection: Strake Jesuit | Type: high_school,152,5.462696939706802
+LOC_130,St. Luke's,hospital,29.7085,-95.3985,0,1,free_flow,congested,True,Intersection: St. Luke's | Type: hospital,130,5.975138247013092
+LOC_077,Allen Parkway & Taft,avenue_intersection,29.764,-95.395,0,1,free_flow,congested,True,Intersection: Allen Parkway & Taft | Type: avenue_intersection,77,5.907238215208054
+LOC_094,Bellaire & Wilcrest,avenue_intersection,29.707,-95.59,0,1,free_flow,congested,True,Intersection: Bellaire & Wilcrest | Type: avenue_intersection,94,5.158974349498749
+LOC_039,US-290 & Hollister,highway_interchange,29.81,-95.48,1,0,congested,free_flow,True,Intersection: US-290 & Hollister | Type: highway_interchange,39,6.760606050491333
+LOC_084,Richmond & Dairy Ashford,avenue_intersection,29.734,-95.62,0,1,free_flow,congested,True,Intersection: Richmond & Dairy Ashford | Type: avenue_intersection,84,5.848333537578583
+LOC_037,US-290 & Fairbanks N Houston,highway_interchange,29.83,-95.5,1,0,congested,free_flow,True,Intersection: US-290 & Fairbanks N Houston | Type: highway_interchange,37,7.312499850988388
+LOC_087,Richmond & Kirkwood,avenue_intersection,29.734,-95.58,0,1,free_flow,congested,True,Intersection: Richmond & Kirkwood | Type: avenue_intersection,87,5.074999779462814
+LOC_049,Westheimer & Wilcrest,avenue_intersection,29.735,-95.59,0,1,free_flow,congested,True,Intersection: Westheimer & Wilcrest | Type: avenue_intersection,49,5.29259267449379
+LOC_193,Southwest Freeway Transit,transit,29.7,-95.5,1,2,congested,stopping,True,Intersection: Southwest Freeway Transit | Type: transit,193,6.561110883951187
+LOC_178,Bear Creek Park,park,29.82,-95.64,1,0,congested,free_flow,True,Intersection: Bear Creek Park | Type: park,178,6.021527796983719
+LOC_045,Westheimer & Fondren,avenue_intersection,29.731,-95.57,0,1,free_flow,congested,True,Intersection: Westheimer & Fondren | Type: avenue_intersection,45,0.0
+LOC_056,Kirby & Alabama,avenue_intersection,29.724,-95.4185,0,1,free_flow,congested,True,Intersection: Kirby & Alabama | Type: avenue_intersection,56,5.463389456272125
+LOC_109,Smart Financial Centre,venue,29.63,-95.65,0,1,free_flow,congested,True,Intersection: Smart Financial Centre | Type: venue,109,0.0
+LOC_030,US-290 & I-610,highway_interchange,29.78,-95.43,1,0,congested,free_flow,True,Intersection: US-290 & I-610 | Type: highway_interchange,30,6.7515552043914795
+LOC_128,Memorial Hermann,hospital,29.71,-95.395,0,1,free_flow,congested,True,Intersection: Memorial Hermann | Type: hospital,128,5.980749726295471
+LOC_036,US-290 & Jones Road,highway_interchange,29.86,-95.58,0,2,free_flow,stopping,True,Intersection: US-290 & Jones Road | Type: highway_interchange,36,0.0
+LOC_127,Houston Methodist,hospital,29.709,-95.399,1,0,congested,free_flow,True,Intersection: Houston Methodist | Type: hospital,127,6.031136393547058
+LOC_168,Cy-Springs High School,high_school,29.91,-95.6,0,2,free_flow,stopping,True,Intersection: Cy-Springs High School | Type: high_school,168,5.431092023849487
+LOC_072,Memorial & SH-6,avenue_intersection,29.769,-95.66,0,1,free_flow,congested,True,Intersection: Memorial & SH-6 | Type: avenue_intersection,72,0.0
+LOC_002,I-10 & SH-6,highway_interchange,29.785,-95.605,1,0,congested,free_flow,True,Intersection: I-10 & SH-6 | Type: highway_interchange,2,6.040288597345352
+LOC_147,Houston Community College,college,29.76,-95.36,0,1,free_flow,congested,True,Intersection: Houston Community College | Type: college,147,5.527022272348404
+LOC_003,I-10 & Grand Parkway,highway_interchange,29.7858,-95.8241,0,1,free_flow,congested,True,Intersection: I-10 & Grand Parkway | Type: highway_interchange,3,0.0
+LOC_024,I-69 & FM-1464,highway_interchange,29.6,-95.65,0,1,free_flow,congested,True,Intersection: I-69 & FM-1464 | Type: highway_interchange,24,5.908333331346512
+LOC_009,I-10 & Gessner,highway_interchange,29.785,-95.545,1,0,congested,free_flow,True,Intersection: I-10 & Gessner | Type: highway_interchange,9,6.016051083803177
+LOC_199,Gulfgate Transit Center,transit,29.69,-95.28,0,2,free_flow,stopping,True,Intersection: Gulfgate Transit Center | Type: transit,199,5.714937746524811
+LOC_133,Houston Northwest Medical Center,hospital,29.98,-95.5,1,2,congested,stopping,True,Intersection: Houston Northwest Medical Center | Type: hospital,133,6.467681169509888
+LOC_177,Terry Hershey Park,park,29.77,-95.62,0,1,free_flow,congested,True,Intersection: Terry Hershey Park | Type: park,177,5.525000214576721
+LOC_012,I-45 & FM-1960,highway_interchange,30.01,-95.41,1,0,congested,free_flow,True,Intersection: I-45 & FM-1960 | Type: highway_interchange,12,7.349999934434891

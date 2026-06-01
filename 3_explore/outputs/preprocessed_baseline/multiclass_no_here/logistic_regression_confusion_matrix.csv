@@ -1,0 +1,4 @@
+,free_flow,congested,stopping
+free_flow,16,16,3
+congested,8,4,2
+stopping,0,0,1

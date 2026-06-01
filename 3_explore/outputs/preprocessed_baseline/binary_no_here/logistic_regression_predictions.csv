@@ -1,0 +1,51 @@
+id,name,type,description,lat,lon,node_index,here_avg_jam_factor_raw,true_label,predicted_label,true_label_name,predicted_label_name,is_misclassified
+LOC_063,Kirby & North,avenue_intersection,Intersection: Kirby & North | Type: avenue_intersection,29.745,-95.4185,63,5.966994524002075,1,1,congested,congested,False
+LOC_066,Memorial & Voss,avenue_intersection,Intersection: Memorial & Voss | Type: avenue_intersection,29.769,-95.48,66,5.720556020736694,1,1,congested,congested,False
+LOC_098,Bellaair & Kirkwood,avenue_intersection,Intersection: Bellaair & Kirkwood | Type: avenue_intersection,29.707,-95.58,98,6.386666923761368,1,1,congested,congested,False
+LOC_191,IAH Airport,airport,Intersection: IAH Airport | Type: airport,29.99,-95.3368,191,5.855788707733154,1,0,congested,free_flow,True
+LOC_108,Cynthia Woods Pavilion,venue,Intersection: Cynthia Woods Pavilion | Type: venue,30.16,-95.46,108,0.0,0,0,free_flow,free_flow,False
+LOC_177,Terry Hershey Park,park,Intersection: Terry Hershey Park | Type: park,29.77,-95.62,177,5.525000214576721,1,1,congested,congested,False
+LOC_009,I-10 & Gessner,highway_interchange,Intersection: I-10 & Gessner | Type: highway_interchange,29.785,-95.545,9,6.016051083803177,1,0,congested,free_flow,True
+LOC_041,Westheimer & Montrose,avenue_intersection,Intersection: Westheimer & Montrose | Type: avenue_intersection,29.739,-95.392,41,5.259407937526703,1,1,congested,congested,False
+LOC_120,Market Street,mall,Intersection: Market Street | Type: mall,30.16,-95.46,120,0.0,0,1,free_flow,congested,True
+LOC_067,Memorial & Gessner,avenue_intersection,Intersection: Memorial & Gessner | Type: avenue_intersection,29.769,-95.54,67,6.427777945995331,1,1,congested,congested,False
+LOC_147,Houston Community College,college,Intersection: Houston Community College | Type: college,29.76,-95.36,147,5.527022272348404,1,1,congested,congested,False
+LOC_057,Kirby & Holcombe,avenue_intersection,Intersection: Kirby & Holcombe | Type: avenue_intersection,29.71,-95.4185,57,5.989145427942276,1,1,congested,congested,False
+LOC_073,Memorial & Kirkwood,avenue_intersection,Intersection: Memorial & Kirkwood | Type: avenue_intersection,29.769,-95.58,73,5.715000033378601,1,1,congested,congested,False
+LOC_146,University of St. Thomas,university,Intersection: University of St. Thomas | Type: university,29.74,-95.39,146,5.311815530061722,1,0,congested,free_flow,True
+LOC_115,Willowbrook Mall,mall,Intersection: Willowbrook Mall | Type: mall,29.99,-95.52,115,7.624999791383743,1,1,congested,congested,False
+LOC_122,Highland Village,mall,Intersection: Highland Village | Type: mall,29.74,-95.45,122,5.624514788389206,1,1,congested,congested,False
+LOC_059,Kirby & Bellaire,avenue_intersection,Intersection: Kirby & Bellaire | Type: avenue_intersection,29.707,-95.43,59,6.046693384647369,1,1,congested,congested,False
+LOC_172,Memorial Park,park,Intersection: Memorial Park | Type: park,29.765,-95.44,172,0.0,0,1,free_flow,congested,True
+LOC_159,Kingwood High School,high_school,Intersection: Kingwood High School | Type: high_school,30.06,-95.2,159,5.194444447755814,1,1,congested,congested,False
+LOC_153,Bellaire High School,high_school,Intersection: Bellaire High School | Type: high_school,29.69,-95.48,153,6.517000466585159,1,1,congested,congested,False
+LOC_036,US-290 & Jones Road,highway_interchange,Intersection: US-290 & Jones Road | Type: highway_interchange,29.86,-95.58,36,0.0,0,0,free_flow,free_flow,False
+LOC_051,Westheimer & Eldridge,avenue_intersection,Intersection: Westheimer & Eldridge | Type: avenue_intersection,29.735,-95.64,51,5.290588170289993,1,1,congested,congested,False
+LOC_015,I-45 & NASA Road 1,highway_interchange,Intersection: I-45 & NASA Road 1 | Type: highway_interchange,29.56,-95.09,15,6.137037068605423,1,0,congested,free_flow,True
+LOC_180,Mason Park,park,Intersection: Mason Park | Type: park,29.73,-95.32,180,5.47497820854187,1,1,congested,congested,False
+LOC_061,Kirby & Sunset,avenue_intersection,Intersection: Kirby & Sunset | Type: avenue_intersection,29.715,-95.4185,61,5.981985837221146,1,1,congested,congested,False
+LOC_014,I-45 & Beltway 8 North,highway_interchange,Intersection: I-45 & Beltway 8 North | Type: highway_interchange,29.975,-95.4,14,7.475000023841858,1,0,congested,free_flow,True
+LOC_145,St. Thomas University,university,Intersection: St. Thomas University | Type: university,29.74,-95.39,145,5.311815530061722,1,0,congested,free_flow,True
+LOC_026,I-69 & SH-99,highway_interchange,Intersection: I-69 & SH-99 | Type: highway_interchange,29.59,-95.72,26,6.076666951179504,1,0,congested,free_flow,True
+LOC_058,Kirby & Braeswood,avenue_intersection,Intersection: Kirby & Braeswood | Type: avenue_intersection,29.7,-95.4185,58,5.7463071048259735,1,1,congested,congested,False
+LOC_008,I-10 & Silber,highway_interchange,Intersection: I-10 & Silber | Type: highway_interchange,29.785,-95.5,8,6.129892200231552,1,1,congested,congested,False
+LOC_068,Memorial & Beltway 8,avenue_intersection,Intersection: Memorial & Beltway 8 | Type: avenue_intersection,29.769,-95.54,68,6.427777945995331,1,1,congested,congested,False
+LOC_194,Eastwood Transit Center,transit,Intersection: Eastwood Transit Center | Type: transit,29.73,-95.31,194,9.100000619888306,1,1,congested,congested,False
+LOC_197,Wesleyan Transit Center,transit,Intersection: Wesleyan Transit Center | Type: transit,29.69,-95.41,197,5.429708689451218,1,1,congested,congested,False
+LOC_045,Westheimer & Fondren,avenue_intersection,Intersection: Westheimer & Fondren | Type: avenue_intersection,29.731,-95.57,45,0.0,0,1,free_flow,congested,True
+LOC_022,I-69 & SH-6,highway_interchange,Intersection: I-69 & SH-6 | Type: highway_interchange,29.62,-95.635,22,6.798611223697662,1,0,congested,free_flow,True
+LOC_099,Bellaire & Rice,avenue_intersection,Intersection: Bellaire & Rice | Type: avenue_intersection,29.707,-95.51,99,5.4593232572078705,1,1,congested,congested,False
+LOC_152,Strake Jesuit,high_school,Intersection: Strake Jesuit | Type: high_school,29.72,-95.52,152,5.462696939706802,1,1,congested,congested,False
+LOC_125,Texas Medical Center,hospital,Intersection: Texas Medical Center | Type: hospital,29.7083,-95.4011,125,5.93812683224678,1,1,congested,congested,False
+LOC_004,I-10 & Beltway 8 East,highway_interchange,Intersection: I-10 & Beltway 8 East | Type: highway_interchange,29.77,-95.13,4,5.590625077486038,1,0,congested,free_flow,True
+LOC_062,Kirby & Main,avenue_intersection,Intersection: Kirby & Main | Type: avenue_intersection,29.708,-95.4185,62,6.019934386014938,1,1,congested,congested,False
+LOC_001,I-10 & I-610 West,highway_interchange,Intersection: I-10 & I-610 West | Type: highway_interchange,29.7715,-95.452,1,5.879166662693024,1,1,congested,congested,False
+LOC_104,Rice Stadium,stadium,Intersection: Rice Stadium | Type: stadium,29.716,-95.406,104,5.863040596246719,1,1,congested,congested,False
+LOC_192,Ellington Airport,airport,Intersection: Ellington Airport | Type: airport,29.6,-95.16,192,0.0,0,0,free_flow,free_flow,False
+LOC_090,Bellaire & Chimney Rock,avenue_intersection,Intersection: Bellaire & Chimney Rock | Type: avenue_intersection,29.707,-95.475,90,6.412053346633911,1,1,congested,congested,False
+LOC_025,I-69 & FM-2234,highway_interchange,Intersection: I-69 & FM-2234 | Type: highway_interchange,29.58,-95.6,25,5.358333051204681,1,0,congested,free_flow,True
+LOC_056,Kirby & Alabama,avenue_intersection,Intersection: Kirby & Alabama | Type: avenue_intersection,29.724,-95.4185,56,5.463389456272125,1,1,congested,congested,False
+LOC_118,Houston Galleria,mall,Intersection: Houston Galleria | Type: mall,29.74,-95.4615,118,5.648558646440506,1,1,congested,congested,False
+LOC_101,Minute Maid Park,stadium,Intersection: Minute Maid Park | Type: stadium,29.7572,-95.3556,101,5.465596675872803,1,1,congested,congested,False
+LOC_093,Bellaire & Fondren,avenue_intersection,Intersection: Bellaire & Fondren | Type: avenue_intersection,29.707,-95.57,93,7.126666456460953,1,0,congested,free_flow,True
+LOC_082,Richmond & Gessner,avenue_intersection,Intersection: Richmond & Gessner | Type: avenue_intersection,29.734,-95.545,82,5.636111468076706,1,1,congested,congested,False

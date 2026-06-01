@@ -1,0 +1,8 @@
+id,name,type,lat,lon,true_label,predicted_label,true_label_name,predicted_label_name,is_misclassified,description,node_index,here_avg_jam_factor_raw
+LOC_108,Cynthia Woods Pavilion,venue,30.16,-95.46,0,1,free_flow,congested,True,Intersection: Cynthia Woods Pavilion | Type: venue,108,0.0
+LOC_120,Market Street,mall,30.16,-95.46,0,1,free_flow,congested,True,Intersection: Market Street | Type: mall,120,0.0
+LOC_172,Memorial Park,park,29.765,-95.44,0,1,free_flow,congested,True,Intersection: Memorial Park | Type: park,172,0.0
+LOC_036,US-290 & Jones Road,highway_interchange,29.86,-95.58,0,1,free_flow,congested,True,Intersection: US-290 & Jones Road | Type: highway_interchange,36,0.0
+LOC_015,I-45 & NASA Road 1,highway_interchange,29.56,-95.09,1,0,congested,free_flow,True,Intersection: I-45 & NASA Road 1 | Type: highway_interchange,15,6.137037068605423
+LOC_045,Westheimer & Fondren,avenue_intersection,29.731,-95.57,0,1,free_flow,congested,True,Intersection: Westheimer & Fondren | Type: avenue_intersection,45,0.0
+LOC_192,Ellington Airport,airport,29.6,-95.16,0,1,free_flow,congested,True,Intersection: Ellington Airport | Type: airport,192,0.0

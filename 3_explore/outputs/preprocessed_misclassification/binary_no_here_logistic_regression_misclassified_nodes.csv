@@ -1,0 +1,15 @@
+id,name,type,lat,lon,true_label,predicted_label,true_label_name,predicted_label_name,is_misclassified,description,node_index,here_avg_jam_factor_raw
+LOC_191,IAH Airport,airport,29.99,-95.3368,1,0,congested,free_flow,True,Intersection: IAH Airport | Type: airport,191,5.855788707733154
+LOC_009,I-10 & Gessner,highway_interchange,29.785,-95.545,1,0,congested,free_flow,True,Intersection: I-10 & Gessner | Type: highway_interchange,9,6.016051083803177
+LOC_120,Market Street,mall,30.16,-95.46,0,1,free_flow,congested,True,Intersection: Market Street | Type: mall,120,0.0
+LOC_146,University of St. Thomas,university,29.74,-95.39,1,0,congested,free_flow,True,Intersection: University of St. Thomas | Type: university,146,5.311815530061722
+LOC_172,Memorial Park,park,29.765,-95.44,0,1,free_flow,congested,True,Intersection: Memorial Park | Type: park,172,0.0
+LOC_015,I-45 & NASA Road 1,highway_interchange,29.56,-95.09,1,0,congested,free_flow,True,Intersection: I-45 & NASA Road 1 | Type: highway_interchange,15,6.137037068605423
+LOC_014,I-45 & Beltway 8 North,highway_interchange,29.975,-95.4,1,0,congested,free_flow,True,Intersection: I-45 & Beltway 8 North | Type: highway_interchange,14,7.475000023841858
+LOC_145,St. Thomas University,university,29.74,-95.39,1,0,congested,free_flow,True,Intersection: St. Thomas University | Type: university,145,5.311815530061722
+LOC_026,I-69 & SH-99,highway_interchange,29.59,-95.72,1,0,congested,free_flow,True,Intersection: I-69 & SH-99 | Type: highway_interchange,26,6.076666951179504
+LOC_045,Westheimer & Fondren,avenue_intersection,29.731,-95.57,0,1,free_flow,congested,True,Intersection: Westheimer & Fondren | Type: avenue_intersection,45,0.0
+LOC_022,I-69 & SH-6,highway_interchange,29.62,-95.635,1,0,congested,free_flow,True,Intersection: I-69 & SH-6 | Type: highway_interchange,22,6.798611223697662
+LOC_004,I-10 & Beltway 8 East,highway_interchange,29.77,-95.13,1,0,congested,free_flow,True,Intersection: I-10 & Beltway 8 East | Type: highway_interchange,4,5.590625077486038
+LOC_025,I-69 & FM-2234,highway_interchange,29.58,-95.6,1,0,congested,free_flow,True,Intersection: I-69 & FM-2234 | Type: highway_interchange,25,5.358333051204681
+LOC_093,Bellaire & Fondren,avenue_intersection,29.707,-95.57,1,0,congested,free_flow,True,Intersection: Bellaire & Fondren | Type: avenue_intersection,93,7.126666456460953

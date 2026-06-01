@@ -1,0 +1,9 @@
+              precision    recall  f1-score   support
+
+   free_flow     0.6667    0.4571    0.5424        35
+   congested     0.2000    0.2857    0.2353        14
+    stopping     0.1667    1.0000    0.2857         1
+
+    accuracy                         0.4200        50
+   macro avg     0.3444    0.5810    0.3545        50
+weighted avg     0.5260    0.4200    0.4513        50
